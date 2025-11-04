@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+body {
+    font-family: lato;
+}
+
+
+.top {
+    height: 382px;
+    border-bottom:8px solid #999999;
+    background-color: white;
+ 
+}
+
+
+.top section {
+    position: absolute;
+    margin-top: 96px;
+    margin-left: 264px;
+
+}
+
+.top section h1 {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 32px;
+    line-height: 120%;
+    letter-spacing: 0%;
+
+
+}
+
+.top section p {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    width: 415px;
+    height: 60px;
+
+}
+.top span{
+    font-weight: bold;
+    color:#009966 ;
+}
+
+.bottom {
+    /* position: absolute; */
+    height: 450px;
+    background-color: #666666;
+
+}
+
+.bottom section{
+    position: absolute;
+    width: 808px;
+height: 312px;
+/* border: 2px solid red; */
+border-bottom: 8px solid #999999;
+background-color: #ffffff;
+margin-top: 72px;
+margin-left: 232px;
+}
+
+.bottom section header{
+    margin-top: 8px;
+    margin-left: -8px;
+    padding-left: 32px;
+    border-bottom: 8px solid #CC9900;
+    position: absolute;
+    width: 398px;
+    height: 60px;
+    background-color: #FFBF00;
+}
+
+.bottom h1{
+    font-size: 24px;
+}
+
+.p1 {
+    margin-top: 92px;
+    margin-left: 24px;
+    width: 752px;
+    font-size: 20px;
+    line-height: 150%;
+
+}
